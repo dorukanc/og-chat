@@ -777,7 +777,12 @@ html.dark .error-box {
 .send-btn {
   position: absolute;
   right: 0.25rem;
-  bottom: 0.375rem;
+  /* 24px button centred on the single-line box (8px pad + 24px line + 8px pad) */
+  bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
   padding: 0.25rem;
   border-radius: 0.375rem;
   color: var(--gray-500);
@@ -893,7 +898,7 @@ html.dark .progress-track {
     padding-left: 0;
   }
   .send-btn {
-    bottom: 0.625rem;
+    bottom: 0.75rem;
     right: 0.5rem;
   }
   .footer-note {
