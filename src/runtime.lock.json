@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-11-30T14:41:06.016Z",
+  "webllmLibsCommit": "5b7251f3bdce957be2a7bf73a6f6c560d9874df4",
+  "hfRevisions": {
+    "mlc-ai/Qwen3.5-0.8B-q4f16_1-MLC": "0ec138972555613c1d7812a821778ad0398c8790",
+    "mlc-ai/Qwen3.5-0.8B-q4f32_1-MLC": "4ed017713f04c91ffe55a9dca8c7ac853c41314d",
+    "mlc-ai/LFM2.5-1.2B-Instruct-q4f16_1-MLC": "5ee9872852480fda71940dbc384ef11bd48347d1",
+    "mlc-ai/LFM2.5-1.2B-Instruct-q4f32_1-MLC": "330583f9f70d886a820ca6a0957004e9ef6ddea3",
+    "mlc-ai/Qwen3.5-2B-q4f16_1-MLC": "dd74e9c8a20c4546df85c844103bff87b6dcacad",
+    "mlc-ai/Qwen3.5-2B-q4f32_1-MLC": "d835e5c41aa56174d915e8a3940cde599d3f5a30",
+    "mlc-ai/MiniCPM5-2B-q4f16_1-MLC": "dde85332796a9d8c050290f0b3aae524159a3bb4",
+    "mlc-ai/MiniCPM5-2B-q4f32_1-MLC": "3824dc9537bfc016cd65a8899f394e66834bae83",
+    "mlc-ai/Ministral-3-3B-Instruct-2512-BF16-q4f16_1-MLC": "eebad8da4ac64947d8dc9507007fc0279bf52454",
+    "mlc-ai/Ministral-3-3B-Instruct-2512-BF16-q4f32_1-MLC": "37ac6cfe41d24aff036c6b3fe37e1469272c4cb4",
+    "mlc-ai/gemma-4-E2B-it-q4f16_1-MLC": "633df598b7a473759367855273c63912c9e2bc9a",
+    "mlc-ai/gemma-4-E2B-it-q4f32_1-MLC": "db5bcb53aa58acb27777ba02a891ff5c95d26ccf",
+    "onnx-community/NVIDIA-Nemotron-3-Nano-4B-BF16-ONNX": "e7b8ae592fe95507bf8c5ffec6c8f2da8caae778",
+    "mlc-ai/Qwen3.5-4B-q4f16_1-MLC": "44b42469f9e192814bfd90440e3b377d89ba7a13",
+    "mlc-ai/Qwen3.5-4B-q4f32_1-MLC": "ce39652c7b493d59331e40ef9c7a87de5a47abe3",
+    "mlc-ai/Phi-4-mini-instruct-q4f16_1-MLC": "c2ecf2bf3a81d201ccdbfb9019d67fb8f0dede52",
+    "mlc-ai/Phi-4-mini-instruct-q4f32_1-MLC": "0477d44927a18ff49282017e0f4c3033744e80ca",
+    "mlc-ai/gemma-2-2b-it-q4f16_1-MLC": "de9cc76f0d4b3a49a0f718df424944054bf1eec1",
+    "mlc-ai/gemma-2-2b-it-q4f32_1-MLC": "5389274865dee69fc1c0f44af37990d933fb4c47",
+    "mlc-ai/gemma3-1b-it-q4f16_1-MLC": "0f6103ed635931ff91a95db543365f0a77cbfb7d",
+    "mlc-ai/Llama-3.2-1B-Instruct-q4f16_1-MLC": "2a37b0a5ecb622d51ddc2fac74de0b95872affd7",
+    "mlc-ai/Llama-3.2-1B-Instruct-q4f32_1-MLC": "a949835e0f9a65335bd834db02a44cf8fae34020",
+    "mlc-ai/Llama-3.2-3B-Instruct-q4f16_1-MLC": "1e80abf71e3d17cd564e2d2b63caa15cb226018e",
+    "mlc-ai/Llama-3.2-3B-Instruct-q4f32_1-MLC": "6083cfdaaf08d2dd4872d7f5b87fb0242aa7d75c",
+    "mlc-ai/SmolLM2-360M-Instruct-q4f16_1-MLC": "3a622fd89e0216e8bb10c410c007c786baa8a033",
+    "mlc-ai/SmolLM2-360M-Instruct-q4f32_1-MLC": "1e6b2ca3684e2bc8a6d39eb36e8d6cd51eb12bda"
+  },
+  "webllmLibs": {
+    "Qwen3.5-0.8B-q4f16_1-MLC": {
+      "file": "Qwen3.5-0.8B-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-0.8B-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "39623bb05581e04616debfd762b8ea0d0f2d641b3afa8ac1df902aac0dfdb04e",
+      "bytes": 7358915
+    },
+    "Qwen3.5-0.8B-q4f32_1-MLC": {
+      "file": "Qwen3.5-0.8B-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-0.8B-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "f30fcfe254da619b356e201be00d4275123ea20afcd57d7a01f1e90a5b04f023",
+      "bytes": 7242026
+    },
+    "LFM2.5-1.2B-Instruct-q4f16_1-MLC": {
+      "file": "LFM2.5-1.2B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/LFM2.5-1.2B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "56413823406857900d4d495036911484965b828f298b4a999be7e4268dd8efc4",
+      "bytes": 6091235
+    },
+    "LFM2.5-1.2B-Instruct-q4f32_1-MLC": {
+      "file": "LFM2.5-1.2B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/LFM2.5-1.2B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "4fb3685b364bf74b261c79ea35ac796bb116272ae57aa190a7405f3f28ef6fe7",
+      "bytes": 6034339
+    },
+    "Qwen3.5-2B-q4f16_1-MLC": {
+      "file": "Qwen3.5-2B-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-2B-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "f3b3c89c5040e600982320307bf15431d6db3f2b719f1d42240df808a1803fd3",
+      "bytes": 7376211
+    },
+    "Qwen3.5-2B-q4f32_1-MLC": {
+      "file": "Qwen3.5-2B-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-2B-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "e3e3173d7cf1d97f7abc6ce0175980e7e1d49a15b68e2b6bfa31381e04239c6c",
+      "bytes": 7258501
+    },
+    "MiniCPM5-2B-q4f16_1-MLC": {
+      "file": "MiniCPM5-2B-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/MiniCPM5-2B-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "4a6f7073e9d61362324f1b225c6f7c220081f6305fd28cfc3f8c17c88792519a",
+      "bytes": 7549797
+    },
+    "MiniCPM5-2B-q4f32_1-MLC": {
+      "file": "MiniCPM5-2B-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/MiniCPM5-2B-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "03ea9729e46683c9386c2e6c79068d72f398bd10670a316c2c523d69b9f8ae60",
+      "bytes": 7287832
+    },
+    "Ministral-3-3B-Instruct-2512-BF16-q4f16_1-MLC": {
+      "file": "Ministral-3-3B-Instruct-2512-BF16-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Ministral-3-3B-Instruct-2512-BF16-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "ed55eaecbda031353b73b67497546aaf3a395a58efd41aea2398634c4501b975",
+      "bytes": 6255623
+    },
+    "Ministral-3-3B-Instruct-2512-BF16-q4f32_1-MLC": {
+      "file": "Ministral-3-3B-Instruct-2512-BF16-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Ministral-3-3B-Instruct-2512-BF16-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "e1ff2a0b65019789e976e4ded6a8db91c7ae3821b948b4964014c72f6d92c4ab",
+      "bytes": 6131846
+    },
+    "gemma-4-E2B-it-q4f16_1-MLC": {
+      "file": "gemma-4-E2B-it-q4f16_1_cs512-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/gemma-4-E2B-it-q4f16_1_cs512-webgpu.wasm",
+      "sha256": "6e9cdce823ca2872184146c9b650f0dcfcd3fb114d79c2e34afa4c20f73ce4d2",
+      "bytes": 12053022
+    },
+    "gemma-4-E2B-it-q4f32_1-MLC": {
+      "file": "gemma-4-E2B-it-q4f32_1_cs512-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/gemma-4-E2B-it-q4f32_1_cs512-webgpu.wasm",
+      "sha256": "c0634183179a711487a5995c96bb5ff8491e70faf65aebad99d766a33a4ca139",
+      "bytes": 11839737
+    },
+    "Qwen3.5-4B-q4f16_1-MLC": {
+      "file": "Qwen3.5-4B-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-4B-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "678b0de0a58403011036d32eae82c8b81a10a87f6abb9622ee97db45df96464b",
+      "bytes": 7671593
+    },
+    "Qwen3.5-4B-q4f32_1-MLC": {
+      "file": "Qwen3.5-4B-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Qwen3.5-4B-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "986cd59c2d375b55d617268413d37ac053792015f6ed60044f1658b97ce78ac8",
+      "bytes": 7525594
+    },
+    "Phi-4-mini-instruct-q4f16_1-MLC": {
+      "file": "Phi-4-mini-instruct-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Phi-4-mini-instruct-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "65982f861fe4323b6ab1448db2e35476643752403ce50e751f3a60aec32747b6",
+      "bytes": 6417249
+    },
+    "Phi-4-mini-instruct-q4f32_1-MLC": {
+      "file": "Phi-4-mini-instruct-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Phi-4-mini-instruct-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "b9c452136262330e976e0115d100dc284f5ca3b6db955e2ecd31c4e036faddde",
+      "bytes": 6281182
+    },
+    "gemma-2-2b-it-q4f16_1-MLC": {
+      "file": "gemma-2-2b-it-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/gemma-2-2b-it-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "7e97bd3ae603ccf45791bd75e9d1fd40a3696ebdf87f75556eee62507279b8f1",
+      "bytes": 6136391
+    },
+    "gemma-2-2b-it-q4f32_1-MLC": {
+      "file": "gemma-2-2b-it-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/gemma-2-2b-it-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "bede1fa2f1f4f434f5c7844dd579bd989a8d362253c2d8d12fd25ddf3bc06d14",
+      "bytes": 6112942
+    },
+    "gemma3-1b-it-q4f16_1-MLC": {
+      "file": "gemma3-1b-it-q4f16_1_cs512-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/gemma3-1b-it-q4f16_1_cs512-webgpu.wasm",
+      "sha256": "2b51f4ed1839fb766c9642c11bedd86ab87b30160300f03242be6e5b0042c49d",
+      "bytes": 6584805
+    },
+    "Llama-3.2-1B-Instruct-q4f16_1-MLC": {
+      "file": "Llama-3.2-1B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Llama-3.2-1B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "8dbd7e81d39291f2666176b846f36d924a603e9480bac739ee5fc0d22f74b1fd",
+      "bytes": 6295402
+    },
+    "Llama-3.2-1B-Instruct-q4f32_1-MLC": {
+      "file": "Llama-3.2-1B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Llama-3.2-1B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "d42643deeb496d4a3486ddf066fe34efec32a4a51b14443301f8212a5f015642",
+      "bytes": 6181403
+    },
+    "Llama-3.2-3B-Instruct-q4f16_1-MLC": {
+      "file": "Llama-3.2-3B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Llama-3.2-3B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "67aec7d4478bc528676bf5de851e7ff5daaa913fcba7a82aae0dabc4dd47f3b7",
+      "bytes": 6952125
+    },
+    "Llama-3.2-3B-Instruct-q4f32_1-MLC": {
+      "file": "Llama-3.2-3B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/Llama-3.2-3B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "7cc5b49f70bb8f7dc00d77f4ebbcddd8425365b6af62fc00c5da1cbb9cb8f2f4",
+      "bytes": 6752452
+    },
+    "SmolLM2-360M-Instruct-q4f16_1-MLC": {
+      "file": "SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "sha256": "bdb36e6719d7c22b086360456651233afe35c494407ccf1b52450a6ad07b6d45",
+      "bytes": 6612452
+    },
+    "SmolLM2-360M-Instruct-q4f32_1-MLC": {
+      "file": "SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "url": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "sha256": "f7a7faecbf17327e66d5cef5a013eaec6ba667de929280078c87beed1a4eb868",
+      "bytes": 6581364
+    }
+  },
+  "ort": {
+    "ort-wasm-simd-threaded.asyncify.mjs": "0966b6105cd936744498aa60df7a22cbd47af3374dbc64a9ab561c08a71e3611",
+    "ort-wasm-simd-threaded.asyncify.wasm": "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082"
+  }
+}
